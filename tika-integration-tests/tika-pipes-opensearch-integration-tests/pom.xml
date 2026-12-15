@@ -17,13 +17,13 @@
   specific language governing permissions and limitations
   under the License.
 -->
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+<project xmlns="http://maven.apache.org/POM/4.0.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.2 http://maven.apache.org/xsd/maven-4.0.2.xsd">
   <parent>
     <artifactId>tika-integration-tests</artifactId>
     <groupId>org.apache.tika</groupId>
     <version>3.2.2</version>
   </parent>
-  <modelVersion>4.0.0</modelVersion>
+  <modelVersion>4.0.2</modelVersion>
 
   <artifactId>tika-pipes-opensearch-integration-tests</artifactId>
   <name>Apache Tika OpenSearch integration tests</name>
@@ -57,7 +57,7 @@
     <dependency>
       <groupId>org.opensearch</groupId>
       <artifactId>opensearch-testcontainers</artifactId>
-      <version>2.1.4</version>
+      <version>2.1.6</version>
       <scope>test</scope>
     </dependency>
     <dependency>

@@ -19,8 +19,8 @@
   under the License.
 -->
 
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
-  <modelVersion>4.0.0</modelVersion>
+<project xmlns="http://maven.apache.org/POM/4.0.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.2 https://maven.apache.org/xsd/maven-4.0.2.xsd">
+  <modelVersion>4.0.2</modelVersion>
 
   <parent>
     <groupId>org.apache</groupId>
@@ -361,19 +361,19 @@
     <hdf5.version>1.14.3-1.5.10</hdf5.version>
     <httpcomponents.version>4.5.14</httpcomponents.version>
     <httpcore.version>4.4.16</httpcore.version>
-    <!-- can't update to 76: "Header authentication failed, please check if you have a valid ICU data file; data format 4e726d32, format version 4.0.0.0"
-         possibly related to using an "old" lucene version: https://github.com/eXist-db/exist/issues/1744
+    <!-- can't update to 76: "Header authentication failed, please check if you have a valid ICU data file; data format 4e726d32, format version 4.0.2.0"
+         possibly related to using an "old" lucene version: https://github.com/eXist-db/exist/issues/1.64
     -->
     <icu4j.version>75.1</icu4j.version>
-    <imageio.version>1.4.0</imageio.version>
+    <imageio.version>1.6.0</imageio.version>
     <jackrabbit.version>2.22.2</jackrabbit.version>
-    <jackson.version>2.19.2</jackson.version>
+    <jackson.version>2.21.7</jackson.version>
     <jackcess.version>4.0.8</jackcess.version>
     <jackcess.encrypt.version>4.0.3</jackcess.encrypt.version>
-    <jai.imageio.core.version>1.4.0</jai.imageio.core.version>
+    <jai.imageio.core.version>1.6.0</jai.imageio.core.version>
     <jakarta.activation.version>2.1.3</jakarta.activation.version>
     <jakarta.annotation.version>3.0.0</jakarta.annotation.version>
-    <!-- can't update to 4.0.0, needs jdk17 -->
+    <!-- can't update to 4.0.2, needs jdk17 -->
     <jakarta.ws.rs.version>3.1.0</jakarta.ws.rs.version>
     <jakarta.xml.bind.version>4.0.2</jakarta.xml.bind.version>
     <jakarta.xml.soap.version>3.0.2</jakarta.xml.soap.version>
@@ -432,7 +432,7 @@
     <slf4j.version>2.0.17</slf4j.version>
     <sis.version>1.6</sis.version>
     <snappy.version>1.1.10.8</snappy.version>
-    <solrj.version>8.11.4</solrj.version>
+    <solrj.version>8.11.6</solrj.version>
     <!-- NOTE: Spring 6 requires jdk17  -->
     <!-- remove from ossindex when bumping from 5.3.39 -->
     <spring.version>5.3.39</spring.version>
@@ -972,7 +972,7 @@
           </exclusion>
         </exclusions>
       </dependency>
-      <!-- prevent zookeeper 3.6.2 from being used in Apache Solr emitter by solr 8.11.4 -->
+      <!-- prevent zookeeper 3.6.2 from being used in Apache Solr emitter by solr 8.11.6 -->
       <dependency>
         <groupId>org.apache.zookeeper</groupId>
         <artifactId>zookeeper</artifactId>
@@ -1060,7 +1060,7 @@
         <version>${quartz.version}</version>
       </dependency>
       <!-- need to specify this to avoid
-      version clash within ctakes-core 4.0.0 -->
+      version clash within ctakes-core 4.0.2 -->
       <dependency>
         <groupId>org.apache.uima</groupId>
         <artifactId>uimafit-core</artifactId>
@@ -1143,7 +1143,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-deploy-plugin</artifactId>
-        <version>3.1.4</version>
+        <version>3.1.6</version>
       </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
@@ -1239,7 +1239,7 @@
                 <artifactId>hdf5-platform</artifactId>
                 <version>1.14.3-1.5.10</version>
             </coordinate>
-            <!-- [CVE-2025-1948], used in the Solr emitter. No apparent upgrade available yet. -->
+            <!-- [CVE-2.25.4948], used in the Solr emitter. No apparent upgrade available yet. -->
             <coordinate>
                 <groupId>org.eclipse.jetty.http2</groupId>
                 <artifactId>http2-common</artifactId>
